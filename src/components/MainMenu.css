@@ -1,0 +1,29 @@
+.main-menu {
+    background-image: url('assets/menu-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-family: monospace;
+}
+
+.main-menu button {
+    margin: 10px;
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    background: rgba(0,0,0,0.7);
+    border: 1px solid gold;
+    color: gold;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.main-menu button:hover {
+    background: gold;
+    color: black;
+}
